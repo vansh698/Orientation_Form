@@ -1,0 +1,13 @@
+venv/
+.venv/
+myvenv/
+wheel/
+__pycache__/
+*.py[cod]
+database.db
+submissions.csv
+instance/
+.env
+.DS_Store
+*.bat
+bat file.txt
